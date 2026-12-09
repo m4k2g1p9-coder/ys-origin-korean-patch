@@ -4,6 +4,8 @@ Steam판 **Ys Origin** 비공식 한글패치입니다. 게임 파일은 포함�
 
 **[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-origin-korean-patch/releases/download/v1.0/Ys-Origin-Korean-Patch-v1.0.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-origin-korean-patch/releases/tag/v1.0)
 
+![타이틀 화면](images/origin_title.jpg)
+
 ## 설치와 제거
 
 1. 게임과 런처를 종료하고 ZIP을 새 폴더에 모두 풉니다.
