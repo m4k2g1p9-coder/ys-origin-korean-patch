@@ -2,9 +2,16 @@
 
 Steam판 **Ys Origin** 비공식 한글패치입니다. 게임 파일은 포함하지 않으며, 설치할 때 내 PC의 게임 파일에 번역과 한글 글꼴을 덧입힙니다.
 
-**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-origin-korean-patch/releases/download/v1.10/Ys-Origin-Korean-Patch-v1.10.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-origin-korean-patch/releases/tag/v1.10)
+**[한글패치 ZIP 다운로드](https://github.com/m4k2g1p9-coder/ys-origin-korean-patch/releases/download/v1.20/Ys-Origin-Korean-Patch-v1.20.zip)** · [릴리스 및 변경 내역](https://github.com/m4k2g1p9-coder/ys-origin-korean-patch/releases/tag/v1.20)
 
-새 판(v1.10)은 게임 폴더를 확인하고 고를 수 있는 설치 창이 추가되었습니다. 번역과 패치 데이터는 v1.0과 같으며, 버전 표기를 v0.00 형식으로 바꿨습니다. v1.0을 이미 설치했다면 다시 설치하지 않아도 됩니다.
+v1.20에서 바뀐 점:
+
+- Steam에서 새로 받은 게임에 설치할 때 "원본과 다른 파일이 있습니다: data.na"라며 멈추던 문제를 고쳤습니다.
+- 레벨 업·상태 이상·보스 이름·층 이름처럼 작은 글꼴로 나오던 문구(122개)가 깨지지 않고 한글로 나옵니다.
+- 번역 전수검사에서 찾은 오역·오타·이름 표기를 고쳤습니다.
+- 일본어로 남아 있던 그림 20장(에멜 부족 알림, 강화 확인 창, 번개·불 스킬 설명 제목, 간판 등)과 전투 문구 "다리 방어"·"방어"를 한글로 바꿨습니다.
+
+이전 판(v1.0, v1.10)이 설치되어 있으면 제거하지 않고 그 위에 바로 설치하면 됩니다.
 
 ![타이틀 화면](images/origin_title.jpg)
 
